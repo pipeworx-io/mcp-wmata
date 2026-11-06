@@ -1,6 +1,6 @@
 {
   "name": "@pipeworx/mcp-wmata",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "WMATA MCP.",
   "type": "module",
   "main": "lib/index.js",
@@ -27,7 +27,7 @@
     "mode": "gateway",
     "slug": "wmata",
     "gatewaySlug": "wmata",
-    "sourceHash": "v1-aaa9692f258eaf81cc6cd87b1e8e1012726b7249e2f3db979da136b949dec9c5",
-    "sourceCommit": "98853f34516646cb7c4c1460f09249b262c0269e"
+    "sourceHash": "v1-2da4a5e0144ed66374d72088d01a6a4f22fe153afea891515ff21d6332ced5fd",
+    "sourceCommit": "78b905fa3a6880dfb85c79150f4bffe8cf50ef00"
   }
 }
